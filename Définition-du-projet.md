@@ -32,6 +32,7 @@
   * sur le bon mail le lien se déplacera
 
 (dès qu'il s'est fait hacké on pourra voir sur un écran ce qui se passe en parallèle du jeu)
+(dès qu'il s'est fait hacké, une fenetre de pause s'affiche en indiquant le temps qu'il a perdu en attendant qu'on lui montre si intéressé)
 
 ## Fin du jeu
 Une fois que le lien du bon mail a été clické et que les quêtes sont finis
