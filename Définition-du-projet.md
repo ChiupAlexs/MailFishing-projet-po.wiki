@@ -21,6 +21,8 @@
   * Consulter et faire du trie
     * Ouvrir boîte mail -> supprimer les faux mail et garder les bons
 
+Il y aura un timer et une barre de progression pour montrer l'avancé au joueur. Cependant, si il supprime un bon mail, sa progression ira en arrière.
+
 * Malus : Le joueur perd des secondes dès qu'il fait une erreur et ça comporte ces éléments : 
   * Suppression d'un bon mail
   * Cliquer sur un mauvais lien
