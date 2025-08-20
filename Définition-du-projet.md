@@ -34,6 +34,15 @@
 (dès qu'il s'est fait hacké on pourra voir sur un écran ce qui se passe en parallèle du jeu)
 (dès qu'il s'est fait hacké, une fenetre de pause s'affiche en indiquant le temps qu'il a perdu en attendant qu'on lui montre si intéressé)
 
+### Les différentes animation qu'il y aura une fois hacké
+* La fausse poste qui envoie des mails sur les colis
+* Des faux lien
+* Des mauvaise pièce jointe à télécharger
+* QR-Code
+* Pop-up de fenêtre
+* glitch
+
+
 ## Fin du jeu
 Une fois que le lien du bon mail a été clické et que les quêtes sont finis
 * si les autres quêtes sont pas finit il ne pourra pas appuyer sur le lien du bon mail
