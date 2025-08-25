@@ -49,3 +49,5 @@ Il y aura un timer et une barre de progression pour montrer l’avancée au joue
 Une fois que le lien du bon mail a été cliqué et que les quêtes sont finies : 
 * si les autres quêtes ne sont pas terminées, il ne pourra pas cliquer sur le lien du bon mail
 * une fois cliqué, un écran de victoire s'affiche et le jeu est finit
+
+# Les différentes étapes (Hackeur)
