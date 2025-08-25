@@ -1,51 +1,51 @@
-# Les différentes étapes
+# Les différentes étapes (Joueur)
 
 ## Introduction
-* Le jeu se lance dans le menu de démarrage
-  * Bouton Jouer / Option
-    * Click sur le btn jouer -> lance le jeu
-    * Click sur le btn option -> renvoie sur la page des options
+* Le jeu se lance dans le menu de démarrage :
+  * Bouton Jouer / Options
+    * Clic sur le bouton Jouer → lance le jeu
+    * Clic sur le bouton Options → renvoie à la page des options
   * Musique de fond
-  * Image animé et nom du jeu
+  * Image animée et nom du jeu
 
 * Affichage du bureau
-  * Dès que le bureau s'affiche un narrateur apparait et explique au joueur par où commencer et le mettre dans le contexte (avec le dossier des quêtes)
-  * Une fois les explications terminés le narrateur propose de clicker sur un lien qui ramène au premier "piège" pour prévenir le joueur de faire attention
-  * Bouton qui apparait pour lancer le timer après la prévention
-  * Timer à démarré
+  * Dès que le bureau s'affiche, un narrateur apparaît et explique au joueur par où commencer et le met dans le contexte (avec le dossier des quêtes)
+  * Une fois les explications terminées, le narrateur propose de cliquer sur un lien qui ramène au premier "piège" pour prévenir le joueur de faire attention
+  * Bouton qui apparaît pour lancer le timer après la prévention
+  * Le timer démarre
 
 ## Déroulement des quêtes
 * Les différentes quêtes que la liste comprendra : 
   * Répondre au message du Boss
-    * Ouvrir "Message" -> aller dans la conv du boss -> lui répondre par un message prédéfini
-  * Consulter et faire du trie
-    * Ouvrir boîte mail -> supprimer les faux mail et garder les bons
+    * Ouvrir "Messages" -> aller dans la conversation du boss -> lui répondre par un message prédéfini
+  * Consulter et faire du tri
+    * Ouvrir la boîte mail -> supprimer les faux mails et garder les bons
 
-Il y aura un timer et une barre de progression pour montrer l'avancé au joueur. Cependant, si il supprime un bon mail, sa progression ira en arrière.
+Il y aura un timer et une barre de progression pour montrer l’avancée au joueur. Cependant, si celui-ci supprime un bon mail, sa progression reculera.
 
-* Malus : Le joueur perd des secondes dès qu'il fait une erreur et ça comporte ces éléments : 
+* Malus : Le joueur perd des secondes dès qu'il fait une erreur et cela comprend les éléments suivants : 
   * Suppression d'un bon mail
   * Cliquer sur un mauvais lien
-  * Répondre aux personnes dans message alors qu'il doit travailler
-* Obstacle : Ils seront là pour déstabiliser le joueur durant le jeu comme : 
-  * Des pop up si il a appuyé sur un mauvais lien
-  * Des messages des collègue dans un groupe qui se raconte leur weekend
-  * pub qui s'affiche en fenêtré
-  * sur le bon mail le lien se déplacera
+  * Répondre aux personnes dans les messages alors qu'il doit travailler
+* Obstacles : Ils sont là pour déstabiliser le joueur durant le jeu, comme : 
+  * Des pop-up si le joueur a cliqué sur un mauvais lien
+  * Des messages des collègues dans un groupe qui se raconte leur weekend
+  * Des pubs qui s'affiche en fenêtré
+  * Sur le bon mail, le lien se déplacera
 
-(dès qu'il s'est fait hacké on pourra voir sur un écran ce qui se passe en parallèle du jeu)
-(dès qu'il s'est fait hacké, une fenetre de pause s'affiche en indiquant le temps qu'il a perdu en attendant qu'on lui montre si intéressé)
+(Dès qu'il s'est fait hacker, on pourra voir sur un écran ce qui se passe en parallèle du jeu)
+(Dès qu'il s'est fait hacker, une fenêtre de pause s'affiche en indiquant le temps qu'il a perdu, en attendant qu’on lui montre, si intéressé)
 
-### Les différentes animation qu'il y aura une fois hacké
+### Les différentes animations qu'il y aura une fois hacké
 * La fausse poste qui envoie des mails sur les colis
-* Des faux lien
-* Des mauvaise pièce jointe à télécharger
+* Des faux liens
+* Des mauvaises pièces jointes à télécharger
 * QR-Code
 * Pop-up de fenêtre
-* glitch
+* Glitch
 
 
 ## Fin du jeu
-Une fois que le lien du bon mail a été clické et que les quêtes sont finis
-* si les autres quêtes sont pas finit il ne pourra pas appuyer sur le lien du bon mail
-* une fois clické dessus un écran de victoire s'affiche et le jeu est finit
+Une fois que le lien du bon mail a été cliqué et que les quêtes sont finies : 
+* si les autres quêtes ne sont pas terminées, il ne pourra pas cliquer sur le lien du bon mail
+* une fois cliqué, un écran de victoire s'affiche et le jeu est finit
