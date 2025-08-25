@@ -6,7 +6,10 @@ Pour se projet nous avons opté pour utiliser un framework d'application qui s'a
 C'est un framework permettant de construire des applications de bureau en utilisant JavaScript, HTML et CSS. En intégrant Chromium et Node.js dans son exécutable, Electron vous permet de maintenir une seule base de code JavaScript et de créer des applications multiplateformes qui fonctionnent sur Windows, macOS et Linux — aucune expérience de développement d'applications natives n'étant requise.
 
 ## Côté infrastructure
-Nous Avons 2 NUC qui seront liés entre eux via un wifi pour gérer la distribution des virus et voir ce qui se passe sur les différents postes quand le joueur se fera hacker.
+Nous Avons 2 NUC qui seront liés entre eux via un wifi pour gérer la distribution des virus et voir ce qui se passe sur les différents postes quand le joueur se fera hacker. Pour ce qui est des écrans, nous aurons un écran de bureau pour le joueur, et pour le hacker, nous aurons un écran de bureau et une télé qui seront dupliqués pour pouvoir faciliter la gestion de la personne derrière le poste hacker et pouvoir montrer l'interface et ce que l'on fait aux visiteurs.
+
+## Virus
+Pour les virus il y aura un logiciel "Quasar" qui permet de créer un exécutable avec les options que l'on veut pour aller le déposer dans le PC victime et ainsi faire la liaison. Une fois le virus activé et la connexion avec Quasar sur le PC attaquant, le logiciel aura un accès complet à distance du PC. Il a un keylogger intégrer, on peut prendre le contrôle à distance graphiquement ou en lignes de commandes, envoyer des fenêtres pop up avec un message de notre choix, éteindre, redémarrer, etc. On pourra ainsi faire plusieurs démonstrations différentes avec les différents joueurs et pas avoir un seul scénario de virus qui fait toujours la même chose. Par contre il faudra que quelqu'un soit derrière le poste hacker pour envoyer gérer cette application.
 
 # Les différentes étapes (Joueur)
 
@@ -61,4 +64,6 @@ Une fois que le lien du bon mail a été cliqué et que les quêtes sont finies 
 * une fois cliqué, un écran de victoire s'affiche et le jeu est finit
 
 # Les différentes étapes (Hackeur)
+Le NUC du hacker aura le logiciel Quasar ouvert et il faudra juste cliquer sur le bouton "start listening" et attendre que le joueur clique sur un lien qui lance l'exécutable sur le PC victime pour pouvoir commencer la démonstration.
+
 
