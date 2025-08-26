@@ -67,8 +67,8 @@ Une fois que le lien du bon mail a été cliqué et que les quêtes sont finies 
 Le NUC du hacker aura le logiciel Quasar ouvert et il faudra juste cliquer sur le bouton "start listening" et attendre que le joueur clique sur un lien qui lance l'exécutable sur le PC victime pour pouvoir commencer la démonstration. Il devra donc effectuer ces actions manuellement.
 
 ## Type de Virus
-*KeyLoger : permet d'enregistrer les touches du clavier de la cible.
-*Cheval de troie : permet de prendre le contrôle de l'ordinateur de la cible par ligne de commande ou interface graphique.
+* KeyLoger : permet d'enregistrer les touches du clavier de la cible.
+* Cheval de troie : permet de prendre le contrôle de l'ordinateur de la cible par ligne de commande ou interface graphique.
 
 ** Affichage du processus
 Si le joueur active un virus dissimulé dans les mails, La tv reliée à l'ordinateur du hackeur s'allumera pour afficher ce qu'il se passe.
