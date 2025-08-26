@@ -70,7 +70,7 @@ Le NUC du hacker aura le logiciel Quasar ouvert et il faudra juste cliquer sur l
 * KeyLoger : permet d'enregistrer les touches du clavier de la cible.
 * Cheval de troie : permet de prendre le contrôle de l'ordinateur de la cible par ligne de commande ou interface graphique.
 
-** Affichage du processus
+## Affichage du processus
 Si le joueur active un virus dissimulé dans les mails, La tv reliée à l'ordinateur du hackeur s'allumera pour afficher ce qu'il se passe.
 Dans le jeu une fois le virus activé il y aura un écran de pause comme quoi l'ordinateur est attaqué par un virus. Le joueur perd du temps sur son chrono et peut relancer la partie à tout moment. (une fois les explications terminées).
 
