@@ -5,7 +5,7 @@ OS : Windows 11 pro
 Nom du PC : NUC-WOLF  
 User : Hacker  
 ### Configuration
-Une fois l'OS installer, renommer le PC correctement puis changer son adresse IP en "172.16.1.10" le connecter au wifi "mailfishing" et redémarrer.
+Une fois l'OS installer, renommer le PC correctement puis changer son adresse IP en ``172.16.1.10`` le connecter au wifi "mailfishing" et redémarrer.
 Après avoir redémarré il faut désactiver intégralement windows defender (antivirus et pare feu) et lancer un script pour le désactiver complètement.
 Ensuite, il faut installer le logiciel Quasar et créer l'exécutable.  
 
