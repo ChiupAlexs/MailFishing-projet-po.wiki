@@ -6,7 +6,7 @@ Nom du PC : NUC-WOLF
 User : Hacker  
 ### Configuration
 Une fois l'OS installer, renommer le PC correctement puis changer son adresse IP en ``172.16.1.10`` le connecter au wifi ``mailfishing`` et redémarrer.
-Après avoir redémarré il faut désactiver intégralement windows defender (antivirus et pare feu) et lancer un script pour le désactiver complètement.
+Après avoir redémarré il faut désactiver intégralement windows defender (antivirus et pare feu).
 Ensuite, il faut installer le logiciel Quasar et créer l'exécutable.  
 
 ## NUC Joueur  
@@ -16,7 +16,7 @@ Nom du PC : NUC-GOAT
 User : Goat  
 ### Configuration  
 Une fois l'OS installer, renommer le PC correctement puis changer son adresse IP en ``172.16.1.20`` le connecter au wifi "mailfishing".
-Avant de redémarré le PC il faut aller dans l'éditeur de registre et aller écrire le chemin suivant : ``HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows Defender`` une fois dans ce dossier, clique droit -> ajouter un valeur DWORD (32bits) et la nommer ``DisableAntiSpyware`` et changer sa valeur à 1. Ensuite, redémarrer le PC. Une fois redémarré, il faut aller voir dans les paramètres si tout a été désactivé (sûrement non) si c'est n'est pas le cas il faut désactiver manuellement pare feu et antivirus et lancer le script pour s'en assurer.
+Avant de redémarré le PC il faut aller dans l'éditeur de registre et aller écrire le chemin suivant : ``HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows Defender`` une fois dans ce dossier, clique droit -> ajouter un valeur DWORD (32bits) et la nommer ``DisableAntiSpyware`` et changer sa valeur à 1. Ensuite, .
 On peut ensuite importer l'exécutable créer sur le PC hacker et le lancer une première fois (defender va le bloquer). Il faut aller dans les paramètres antivirus, sous menaces actuelles, il faut cliquer sur historique de protection, trouver la mise en quarantaine et cliquer sur action puis restaurer.
 
 # Installation et configuration Router
