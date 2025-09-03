@@ -5,7 +5,7 @@ OS : Windows 11 pro
 Nom du PC : NUC-WOLF  
 User : Hacker  
 ### Configuration
-Une fois l'OS installer, renommer le PC correctement puis changer son adresse IP en ``172.16.1.10`` le connecter au wifi ``mailfishing`` et redémarrer.
+Une fois l'OS installer, renommez le PC correctement puis changez son adresse IP en ``172.16.1.10`` le connecter au wifi ``mailfishing`` et redémarrez.
 Après avoir redémarré il faut désactiver intégralement windows defender (_cf. Désactivation defender_).
 Ensuite, il faut installer le logiciel Quasar et créer l'exécutable.  
 
@@ -15,7 +15,7 @@ OS : Windows 11 pro
 Nom du PC : NUC-GOAT  
 User : Goat  
 ### Configuration  
-Une fois l'OS installer, renommer le PC correctement puis changer son adresse IP en ``172.16.1.20`` le connecter au wifi "mailfishing".
+Une fois l'OS installer, renommez le PC correctement puis changez son adresse IP en ``172.16.1.20`` le connecter au wifi "mailfishing".
 Avant de redémarrer le PC il faut d'abord désactiver windows defender (_cf. Désactivation Defender_).
 On peut ensuite importer l'exécutable créer sur le PC hacker et le lancer pour tester son fonctionnement.
 
