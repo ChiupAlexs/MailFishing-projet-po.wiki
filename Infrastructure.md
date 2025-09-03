@@ -24,6 +24,7 @@ Marche à suivre pour désactiver windows defender sans qu'il ne se réactive à
 - cliquez simultanément ``Win + R`` puis tapez ``msconfig``, sous l'onglet ``démarrer`` -> options de démarrage -> cochez Démarrage sécurisé -> minimal puis redémarrez le PC
 - Une fois en mode sans échecs lancer un terminal de commande en administrateur et écrivez la commande suivante : ``REG ADD "HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\WinDefend" /v "DependOnService" /t REG_MULTI_SZ /d "RpcSs\0DISABLED" /f``.
 - Une fois la commande réussie, retournez dans ``msconfig``, décochez le démarrage sécurisé et redémarrez l'ordinateur.
+- Pour vérifier que la manipulation a bien marché : Ouvrez le registre ``Win + R`` -> ``regedit`` et allez à : ``HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\WinDefend``. Vérifiez que la valeur ``DependOnService`` contient bien ``RpcSs`` et ``DISABLED``.
 
 # Installation et configuration Router
 D'abord on commence par reset le router avec le bouton derrière. Ensuite, on le connecte à un PC avec un câble RJ45. Sur le PC, il faut changer l'adresse IP de la carte ethernet en "192.168.88.x", ouvrir un navigateur et chercher l'adresse IP suivante : ``192.168.88.1``.
