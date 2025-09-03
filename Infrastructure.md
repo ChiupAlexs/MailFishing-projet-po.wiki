@@ -6,7 +6,7 @@ Nom du PC : NUC-WOLF
 User : Hacker  
 ### Configuration
 Une fois l'OS installer, renommer le PC correctement puis changer son adresse IP en ``172.16.1.10`` le connecter au wifi ``mailfishing`` et redémarrer.
-Après avoir redémarré il faut désactiver intégralement windows defender (antivirus et pare feu).
+Après avoir redémarré il faut désactiver intégralement windows defender (_cf. Désactivation Defender_).
 Ensuite, il faut installer le logiciel Quasar et créer l'exécutable.  
 
 ## NUC Joueur  
@@ -16,8 +16,14 @@ Nom du PC : NUC-GOAT
 User : Goat  
 ### Configuration  
 Une fois l'OS installer, renommer le PC correctement puis changer son adresse IP en ``172.16.1.20`` le connecter au wifi "mailfishing".
-Avant de redémarré le PC il faut aller dans l'éditeur de registre et aller écrire le chemin suivant : ``HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows Defender`` une fois dans ce dossier, clique droit -> ajouter un valeur DWORD (32bits) et la nommer ``DisableAntiSpyware`` et changer sa valeur à 1. Ensuite, .
+Avant de redémarrer le PC il faut d'abord désactiver windows defender (cf. Désactivation Defender).
 On peut ensuite importer l'exécutable créer sur le PC hacker et le lancer une première fois (defender va le bloquer). Il faut aller dans les paramètres antivirus, sous menaces actuelles, il faut cliquer sur historique de protection, trouver la mise en quarantaine et cliquer sur action puis restaurer.
+
+## Désactivation defender
+Marche à suivre pour désactiver windows defender sans qu'il ne se réactive à chaque redémarrage du PC :  
+- cliquez simultanément ``Win + R`` puis tapez ``msconfig``, sous l'onglet ``démarrer`` -> options de démarrage -> cochez Démarrage sécurisé -> minimal puis redémarrez le PC
+- Une fois en mode sans échecs lancer un terminal de commande en administrateur et écrivez la commande suivante : ``REG ADD "HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\WinDefend" /v "DependOnService" /t REG_MULTI_SZ /d "RpcSs\0DISABLED" /f``.
+- Une fois la commande réussie, retournez dans ``msconfig``, décochez le démarrage sécurisé et redémarrez l'ordinateur.
 
 # Installation et configuration Router
 D'abord on commence par reset le router avec le bouton derrière. Ensuite, on le connecte à un PC avec un câble RJ45. Sur le PC, il faut changer l'adresse IP de la carte ethernet en "192.168.88.x", ouvrir un navigateur et chercher l'adresse IP suivante : ``192.168.88.1``.
