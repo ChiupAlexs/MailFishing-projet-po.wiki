@@ -17,7 +17,7 @@ User : Goat
 ### Configuration  
 Une fois l'OS installer, renommer le PC correctement puis changer son adresse IP en ``172.16.1.20`` le connecter au wifi "mailfishing".
 Avant de redémarrer le PC il faut d'abord désactiver windows defender (_cf. Désactivation Defender_).
-On peut ensuite importer l'exécutable créer sur le PC hacker et le lancer une première fois (defender va le bloquer). Il faut aller dans les paramètres antivirus, sous menaces actuelles, il faut cliquer sur historique de protection, trouver la mise en quarantaine et cliquer sur action puis restaurer.
+On peut ensuite importer l'exécutable créer sur le PC hacker et le lancer pour tester son fonctionnement.
 
 ## Désactivation defender
 Marche à suivre pour désactiver windows defender sans qu'il ne se réactive à chaque redémarrage du PC :  
