@@ -6,7 +6,7 @@ Nom du PC : NUC-WOLF
 User : Hacker  
 ### Configuration
 Une fois l'OS installer, renommer le PC correctement puis changer son adresse IP en ``172.16.1.10`` le connecter au wifi ``mailfishing`` et redémarrer.
-Après avoir redémarré il faut désactiver intégralement windows defender ([AccèsDésactivationDefender](#Désactivation defender)).
+Après avoir redémarré il faut désactiver intégralement windows defender (_cf. Désactivation defender_).
 Ensuite, il faut installer le logiciel Quasar et créer l'exécutable.  
 
 ## NUC Joueur  
