@@ -1,7 +1,9 @@
 # Application Maily
 Cette page permet la gestion des mails.
 Le but sera de supprimer les mauvais mails et garder les bons mails.
-Si un bon mail est supprimé le joueur perdra du temps et des points.
+Si un bon mail est sup
+<img width="1536" height="1024" alt="ChatGPT_Image_3_sept _2025_11_32_12" src="https://github.com/user-attachments/assets/9753aaaa-b5d1-4660-a490-86dc89b30a13" />
+primé le joueur perdra du temps et des points.
 
 Voici les différentes fonctionnalités de l'application : 
 ## Chargement des mails
