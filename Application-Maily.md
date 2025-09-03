@@ -13,7 +13,11 @@ La fonction `loadMails()` est lancé lors du chargement de la page et récupère
 
 Puis, la fonction va modifier dynamiquement la page html pour ajouter les mails
 
-## la persistance des données
+## Affichage des mails aléatoires
+Cette fonctionnalité va permettre d'afficher certains mails du fichier json (9 faux et 1 vrai) et que ce ne soit pas les mêmes à chaque fois.
+Pour cela nous avons implémenté dans la fonction `loadMails()` une boucle while qui va parcourir 9 fois la liste des faux mails en prenant un index aléatoire grâce à `Math.random()`. C'est le même procédé pour le vrai mail.
+
+## La persistance des données
 Dans une application, une chose importante serait de pouvoir garder les mails déjà supprimés et les mails gardés entre les différentes pages sans devoir recommencer le trie des mails à chaque fois qu'on entre dans la page maily.
 
 Pour cela `sessionStorage` a été utilisé.
