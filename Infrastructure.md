@@ -42,5 +42,5 @@ Une fois le logiciel démarré, cliquez sur "builder" et créez l'exécutable du
 - ``Enable keyboard logging`` -> ``set directory attributes to hidden``.  
 <img width="531" height="448" alt="MonitoringSettings" src="https://github.com/user-attachments/assets/9d91e84d-4bad-44e7-b252-adcbba496935" />  
 
-Une fois ces options cochées on peut cliquer sur ``build client`` et ça va créer un exécutable ``client.exe``.  
+Une fois ces options cochées on peut cliquer sur ``build client`` qui va créer un exécutable ``client.exe``.  
 Après avoir créé l'exécutable il ne reste plus qu'à le transférer sur la machine victime.
