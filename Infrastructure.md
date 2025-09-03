@@ -35,9 +35,12 @@ Comme virus nous allons utiliser le logiciel appelé Quasar, pour l'installer il
 Une fois le logiciel démarré, cliquez sur "builder" et créez l'exécutable du virus avec les options suivantes :  
 - host -> ``172.16.1.10`` -> add -> port : 4782  
 <img width="535" height="455" alt="AddHost" src="https://github.com/user-attachments/assets/0d9dee3b-d6c2-478a-a9e4-7bc371f319a9" />  
+
 - cochez ``install client``, ``set file attributes to hidden``, ``get subdir attributes to hidden``  
 <img width="536" height="449" alt="InstallSettings" src="https://github.com/user-attachments/assets/100fb6a0-7248-4a00-bffe-16ef055f76a3" />  
+
 - ``Enable keyboard logging`` -> ``set directory attributes to hidden``.  
 <img width="531" height="448" alt="MonitoringSettings" src="https://github.com/user-attachments/assets/9d91e84d-4bad-44e7-b252-adcbba496935" />  
+
 Une fois ces options cochées on peut cliquer sur build et ça va créer un exécutable ``client.exe``.  
 Après avoir créé l'exécutable il ne reste plus qu'à le transférer sur la machine victime.
