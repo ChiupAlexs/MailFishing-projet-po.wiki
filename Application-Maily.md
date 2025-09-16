@@ -17,6 +17,11 @@ Puis, la fonction va modifier dynamiquement la page html pour ajouter les mails
 Cette fonctionnalité va permettre d'afficher certains mails du fichier json (9 faux et 1 vrai) et que ce ne soit pas les mêmes à chaque fois.
 Pour cela nous avons implémenté dans la fonction `loadMails()` une boucle while qui va parcourir 9 fois la liste des faux mails en prenant un index aléatoire grâce à `Math.random()`. C'est le même procédé pour le vrai mail la boucle va juste parcourir 1 seule fois.
 
+## Choix de date aléatoire pour les mails
+Lorsqu'on charge les mails (dans `loadMails()`) une date aléatoire entre le 1er septembre et aujourd'hui va être généré et définis dans chaque mail.
+
+Cette fonctionnalité est utile pour avoir une expérience encore plus unique sur l'application.
+
 ## La persistance des données
 Dans une application, une chose importante serait de pouvoir garder les mails déjà supprimés et les mails gardés entre les différentes pages sans devoir recommencer le trie des mails à chaque fois qu'on entre dans la page maily.
 
