@@ -9,7 +9,7 @@ C'est un framework permettant de construire des applications de bureau en utilis
 Nous Avons 2 NUC qui seront liés entre eux via un wifi pour gérer la distribution des virus et voir ce qui se passe sur les différents postes quand le joueur se fera hacker. Pour ce qui est des écrans, nous aurons un écran de bureau pour le joueur, et pour le hacker, nous aurons un écran de bureau et une télé qui seront dupliqués pour pouvoir faciliter la gestion de la personne derrière le poste hacker et pouvoir montrer l'interface et ce que l'on fait aux visiteurs.
 
 ## Virus
-Pour les virus il y aura un logiciel "Quasar" qui permet de créer un exécutable avec les options que l'on veut pour aller le déposer dans le PC victime et ainsi faire la liaison. Une fois le virus activé et la connexion avec Quasar sur le PC attaquant, le logiciel aura un accès complet à distance du PC. Il a un keylogger intégré, on peut prendre le contrôle à distance graphiquement ou en lignes de commandes, envoyer des fenêtres pop-up avec un message de notre choix, éteindre, redémarrer, etc. On pourra ainsi faire plusieurs démonstrations différentes avec les différents joueurs et pas avoir un seul scénario de virus qui fait toujours la même chose. Par contre il faudra que quelqu'un soit derrière le poste hacker pour envoyer gérer cette application.
+Pour les virus il y aura un logiciel "Quasar" qui permet de créer un exécutable avec les options que l'on veut pour aller le déposer dans le PC victime et ainsi faire la liaison. Une fois le virus activé et la connexion avec Quasar sur le PC attaquant, le logiciel aura un accès complet à distance du PC. Il a un keylogger intégré, on peut prendre le contrôle à distance graphiquement ou en lignes de commandes, envoyer des fenêtres pop-up avec un message de notre choix, éteindre, redémarrer, etc. On pourra ainsi faire plusieurs démonstrations différentes avec les différents joueurs et pas avoir un seul scénario de virus qui fait toujours la même chose. Par contre il faudra que quelqu'un soit derrière le poste hacker pour envoyer, gérer cette application.
 
 # Les différentes étapes (Joueur)
 
@@ -42,8 +42,8 @@ Il y aura un timer et une barre de progression pour montrer l’avancée au joue
   * Répondre aux personnes dans les messages alors qu'il doit travailler
 * Obstacles : Ils sont là pour déstabiliser le joueur durant le jeu, comme : 
   * Des pop-up si le joueur a cliqué sur un mauvais lien
-  * Des messages des collègues dans un groupe qui se raconte leur weekend
-  * Des pubs qui s'affiche en fenêtré
+  * Des messages des collègues dans un groupe qui se racontent leur weekend
+  * Des pubs qui s'affichent en fenêtré
   * Sur le bon mail, le lien se déplacera
 
 (Dès qu'il s'est fait hacker, on pourra voir sur un écran ce qui se passe en parallèle du jeu)
