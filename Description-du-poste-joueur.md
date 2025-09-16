@@ -3,7 +3,7 @@
 Quand le joueur appuie sur un des liens qui se trouve dans les mails, ça va lancer l'exécutable du virus sur la machine physique qui donnera l'accès à distance au PC hacker.
 
 ## Formulaire
-Dès que le joueur aura cliquer sur le lien ça va lancer l'exécutable du virus et l'amener sur un formulaire qu'il de devra remplir et envoyé, le hacker pourra alors récolter les données en un clique.
+Dès que le joueur aura cliqué sur le lien ça va lancer l'exécutable du virus et l'amener sur un formulaire qu'il devra remplir et envoyer, le hacker pourra alors récolter les données en un clique.
 
 # évènements
 ## Virus activé
