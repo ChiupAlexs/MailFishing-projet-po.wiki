@@ -6,7 +6,7 @@ Elle possède une barre de progression et des check-box.
 
 Les quêtes : 
 * Répondre au patron
-* Supprimer 5 mauvais mail.
+* Supprimer 5 mauvais mails.
 * Consulter tous les bons mails.
 
 ## Les check-boxs
