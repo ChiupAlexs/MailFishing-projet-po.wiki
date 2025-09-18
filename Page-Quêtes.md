@@ -11,3 +11,8 @@ Les quêtes :
 
 ## Les check-boxs
 les styles sont déjà insérés mais il faut juste rajouter, dans l'img des check-boxs, `src="../images/check-icon.png"`.
+
+sans le src (quête non fini) : 
+![]()
+
+Avec le src (quête fini) : 
