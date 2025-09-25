@@ -18,3 +18,16 @@ sans le src (quête non fini) :
 Avec le src (quête fini) : 
 
 <img width="469" height="64" alt="Capture d'écran 2025-09-18 093932" src="https://github.com/user-attachments/assets/0ec57073-44dd-48d3-b829-2dc6f7c946c1" />
+
+## Notifications des quêtes
+Dans `main.js`, la fonction `afficherReussiteQuete()` va prendre en paramètre l'id de la quête.
+
+Si la quête est terminée il va afficher une notification de réussite de la quête.
+
+<img width="385" height="107" alt="Capture d'écran 2025-09-25 090310" src="https://github.com/user-attachments/assets/dc446250-e048-4014-ad34-d3eb51433898" />
+
+Si la quête n'est pas terminé il va afficher une notification de progression.
+
+<img width="395" height="112" alt="Capture d'écran 2025-09-25 090212" src="https://github.com/user-attachments/assets/d3245425-dce0-4713-876a-06a7c444e56d" />
+
+La fonction va créer lui-même les éléments de la notification dans le dom ce qui permet de l'utiliser sur toutes les pages.
