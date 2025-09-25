@@ -5,9 +5,8 @@ Elle possède une barre de progression et des check-box.
 ## Les différentes quêtes
 
 Les quêtes : 
-* Répondre au patron
-* Supprimer 5 mauvais mails.
 * Consulter tous les bons mails.
+* Supprimer au moins 5 mauvais mails.
 
 ## Les check-boxs
 les styles sont déjà insérés mais il faut juste rajouter, dans l'img des check-boxs, `src="../images/check-icon.png"`.
