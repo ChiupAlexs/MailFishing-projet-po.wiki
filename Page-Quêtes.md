@@ -34,4 +34,4 @@ Si la quête n'est plus réalisable (comme quand on supprime le bon mail sans av
 
 <img width="380" height="99" alt="Capture d'écran 2025-10-01 082212" src="https://github.com/user-attachments/assets/63425d2d-05bd-4f6c-8da0-8d4bcdcaacbe" />
 
-La fonction va créer lui-même les éléments de la notification dans le dom ce qui permet de l'utiliser sur toutes les pages.
+La fonction va créer elle-même les éléments de la notification dans le dom ce qui permet de l'utiliser sur toutes les pages.
