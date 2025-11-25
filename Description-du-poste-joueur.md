@@ -7,4 +7,4 @@ Dès que le joueur aura cliqué sur le lien ça va lancer l'exécutable du virus
 
 # évènements
 ## Virus activé
-Quand le joueur aura activé le virus, depuis l'autre NUC on pourra créer des évènements qui se produiront sur le NUC du joueur (pop-up de fenêtre avec un texte, supprimer un fichier, ouvrir ou fermer les pages)
+Quand le joueur aura activé le virus, depuis le PC portable on pourra créer des évènements qui se produiront sur le NUC du joueur (pop-up de fenêtre avec un texte, supprimer un fichier, ouvrir ou fermer les pages)
