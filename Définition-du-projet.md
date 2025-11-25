@@ -63,11 +63,11 @@ Une fois que le lien du bon mail a été cliqué et que les quêtes sont finies 
 * si les autres quêtes ne sont pas terminées, il ne pourra pas cliquer sur le lien du bon mail
 * une fois cliqué, un écran de victoire s'affiche et le jeu est fini
 
-# Les différentes étapes (Hackeur)
-Le NUC du hacker aura le logiciel Quasar ouvert et il faudra juste cliquer sur le bouton "start listening" et attendre que le joueur clique sur un lien qui lance l'exécutable sur le PC victime pour pouvoir commencer la démonstration. Il devra donc effectuer ces actions manuellement.
+# Les différentes étapes (Hacker)
+Le Laptop du hacker aura le logiciel Quasar ouvert et il faudra juste cliquer sur le bouton "start listening" et attendre que le joueur clique sur un lien qui lance l'exécutable sur le PC victime pour pouvoir commencer la démonstration. Il devra donc effectuer ces actions manuellement.
 
 ## Affichage du processus
-Si le joueur active un virus dissimulé dans les mails, La tv reliée à l'ordinateur du hackeur s'allumera pour afficher ce qu'il se passe.
+Si le joueur active un virus dissimulé dans les mails, L'écran qui sera connecter au Laptop s'allumera pour afficher ce qu'il se passe.
 Dans le jeu, une fois le virus activé, il y aura un écran de pause comme quoi l'ordinateur est attaqué par un virus. Le joueur perd du temps sur son chrono et peut relancer la partie à tout moment. (une fois les explications terminées).
 
 
