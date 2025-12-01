@@ -10,4 +10,4 @@ Pour installer le jeu :
 - Lancer le fichier .exe.
 - Le jeu est censé se lancer.
  
-Les objectifs se trouvent dans la page [Objectifs](url).
+Les objectifs se trouvent dans la page [Objectifs](https://github.com/ChiupAlexs/MailFishing-projet-po/wiki/Objectifs-pour-les-groupes-de-reprise-du-projet).
