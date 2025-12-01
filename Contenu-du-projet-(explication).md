@@ -32,3 +32,6 @@ Ce répertoire sert à insérer ``l'icone`` de votre app pour que vous la retrou
 ### src/images
 Ce répertoire regroupe toutes les images de l'app. Ces images sont utilisées dans les pages html grâce à l'attribut ``href=" (chemin vers l'image)"`` dans une balise ``<img>``.
 
+<img width="287" height="534" alt="image" src="https://github.com/user-attachments/assets/329f05b1-2ed7-483e-9aeb-ddff5600f20c" />
+
+
