@@ -6,4 +6,4 @@
 
 Pour vous aider à réaliser ces objectifs nous vous mettons ces documentation à disposition : 
 
-* [Explication du contenu](https://github.com/ChiupAlexs/MailFishing-projet-po/wiki/Contenu-du-projet-(explication))
+* [Contenu du projet (explication)](https://github.com/ChiupAlexs/MailFishing-projet-po/wiki/Contenu-du-projet-(explication))
