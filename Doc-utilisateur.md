@@ -17,12 +17,12 @@ Le joueur sera l’employé et la personne qui joue l’hacker sera une personne
 - Un Access point  
 
 # Installation  
-Tout d’abord, allumer le NUC (mdp : Pèléasyxerrt) et ensuite, il devrait y avoir un raccourci pour le jeu mailfishing. 
+Tout d’abord, allumer le NUC *(mdp : Pèléasyxerrt)* et ensuite, il devrait y avoir un raccourci pour le jeu mailfishing. 
 Si il y a le « Activer Windows » en bas à droite de l’écran : Ouvrez un invite de commande en administrateur et entrez la commande slmgr /rearm puis redémarrez le PC.
 **Le PC doit être connecter au réseau wifi de MailFishing**
 Après suivez ce chemin pour trouver le .exe du jeu :
 **dist/MailFishing-win32-x64/MailFishing.exe**
-L’application ressemble au logo d’électron :
+L’application ressemble au logo d’électron :  
 <img width="110" height="110" alt="image" src="https://github.com/user-attachments/assets/ca4f500a-b25f-4196-867d-f9e80ae14646" />  
  
 Ensuite allumer le PC de l’hacker *(mdp : Admlocal2)*, **connectez-le également au réseau wifi de MailFishing** si ce n’est pas encore fait puis lancez l’application qui se nomme **Quasar**.  
