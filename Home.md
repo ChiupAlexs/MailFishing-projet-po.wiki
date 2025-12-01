@@ -3,7 +3,7 @@ Bienvenue au projet MailFishing-projet-po.
 Pour installer le jeu : 
 - Installer l'infrastructure à partir de la page [Infrastructure](https://github.com/ChiupAlexs/MailFishing-projet-po/wiki/Infrastructure).
 - Il faut cloner le projet Github dans un pc à part.
-- Il faut installer npm si il n'a pas été déjà installé.
+- Il faut installer npm si il n'a pas été déjà installé sur le pc.
 - Dans la racine du projet, faire la commande ```npm install```
 - Puis la commande ```npm run dev``` pour tester si tous les packages ont bien été installés
 - Puis la commande ```npx electron-packager . MailFishing --platform=win32 --arch=x64 --out=dist --overwrite```
