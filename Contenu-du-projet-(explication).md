@@ -22,4 +22,6 @@ Ce répertoire regroupe chaque pages crées dans le projet comme :
 * L'interface de l'application maily 
 * etc...
 
+<img width="257" height="415" alt="image" src="https://github.com/user-attachments/assets/3deed896-d492-40d8-9ffc-70d22113a4c2" />
+
 
