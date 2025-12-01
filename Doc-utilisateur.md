@@ -44,7 +44,8 @@ Pour les liens qui ouvriront un formulaire et lancent le virus également, il y 
 **Exemples d’utilisation de Quasar :**  
 Prendre le contrôle de la souris via le remote desktop sous User support.  
 Envoyer un pop-up à l’écran avec Show Messagebox sous User support.  
-Exemple : WARNING -> Vous vous êtes fait hacker -> OK -> Error  
+Exemple :  
+- WARNING -> Vous vous êtes fait hacker -> OK -> Error  
 Envoyer des commandes en remote Shell sous Administration.  
 Exemples :  
 - start C:\Users\Goat\Desktop\Virus.txt
