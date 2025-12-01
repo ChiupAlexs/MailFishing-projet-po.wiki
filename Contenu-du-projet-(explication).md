@@ -37,6 +37,7 @@ Ce répertoire regroupe toutes les images de l'app. Ces images sont utilisées d
 ### src/json
 Ce répertoire contient les fichiers avec les données de chaque mails (vrai et faux). Ces données seront ensuite affichées dynamiquement avec du ``javascript``. Voici la forme qu'ont les mails sous format ``JSON`` : 
 
+si l'image n'est pas très lidible ouvrez là dans une nouvelle fenêtre.
 <img width="1655" height="500" alt="image" src="https://github.com/user-attachments/assets/6f75af60-0943-487a-abe2-b5c54be35f47" />
 
 
