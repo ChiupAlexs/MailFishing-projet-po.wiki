@@ -5,3 +5,5 @@
 
 ### src/css
 Toutes les modifications de style de chaque pages du projet avec comme nom ``[nom-page].css``
+<img width="313" height="564" alt="image" src="https://github.com/user-attachments/assets/eefb91af-4d0f-4893-85fe-3a486a66b15f" />
+
