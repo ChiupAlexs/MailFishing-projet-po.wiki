@@ -39,6 +39,8 @@ Ce répertoire contient les fichiers avec les données de chaque mails (vrai et 
 
 si l'image n'est pas très lisible ouvrez la dans une nouvelle fenêtre.
 <img width="1655" height="500" alt="image" src="https://github.com/user-attachments/assets/6f75af60-0943-487a-abe2-b5c54be35f47" />
+<img width="203" height="88" alt="image" src="https://github.com/user-attachments/assets/dcaf0a06-cec0-4dc3-a088-052377155ad5" />
+
 
 
 
