@@ -15,4 +15,6 @@ Ce répertoire permet d'utiliser des polices téléchargées au préalable.
 
 
 ### src/html
+Ce répertoire regroupe chaque pages crées dans le projet comme : * Les interfaces des vrai mails ou faux mails *La page du menu de démarrage et de fin *L'interface de l'application maily *etc...
+
 
