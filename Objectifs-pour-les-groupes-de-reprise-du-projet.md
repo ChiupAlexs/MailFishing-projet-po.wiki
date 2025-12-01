@@ -5,4 +5,5 @@
 * Changer le curseur de la souris dans le jeu (normal et au survol d'un élément)
 
 Pour vous aider à réaliser ces objectifs nous vous mettons ces documentation à disposition : 
-https://github.com/ChiupAlexs/MailFishing-projet-po/wiki/Contenu-du-projet-(explication)
+
+* [Explication du contenu](https://github.com/ChiupAlexs/MailFishing-projet-po/wiki/Contenu-du-projet-(explication))
