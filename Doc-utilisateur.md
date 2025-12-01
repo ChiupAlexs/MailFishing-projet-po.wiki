@@ -3,6 +3,7 @@ Le projet MailFishing est composé de 2 postes séparer d’un mur
 - Le poste de l’employé
 - Le poste de l’Hacker
 <img width="681" height="603" alt="image" src="https://github.com/user-attachments/assets/1cc00542-4983-4cc8-9122-548954e97c33" />  
+
 Le joueur sera l’employé et la personne qui joue l’hacker sera une personne responsable du stand donc un apprenti.  
 
 **Le poste de l’employé se compose de**  
