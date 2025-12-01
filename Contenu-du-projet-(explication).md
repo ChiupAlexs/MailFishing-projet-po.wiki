@@ -10,7 +10,8 @@ le dossier faussesQuetesMails et vraiesQuetesMails sont les styles pour les inte
 <img width="313" height="564" alt="image" src="https://github.com/user-attachments/assets/eefb91af-4d0f-4893-85fe-3a486a66b15f" />
 
 ### src/fonts
-Ce répertoire permet d'utiliser des polices téléchargées au préalable.  
+Ce répertoire permet d'utiliser des polices téléchargées au préalable.
+
 <img width="297" height="81" alt="image" src="https://github.com/user-attachments/assets/1962bdd1-a6a7-447c-bddf-5cb1dab88dbc" />
 
 
