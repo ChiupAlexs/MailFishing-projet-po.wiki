@@ -25,9 +25,10 @@ Ce répertoire regroupe chaque pages crées dans le projet comme :
 <img width="257" height="415" alt="image" src="https://github.com/user-attachments/assets/3deed896-d492-40d8-9ffc-70d22113a4c2" />
 
 ### src/icon
-Ce répertoire sert à insérer l'icone de votre app pour que vous la retrouviez plus rapidement (ce répertoire est la juste pour améliorer la gestion des images)
+Ce répertoire sert à insérer ``l'icone`` de votre app pour que vous la retrouviez plus rapidement (ce répertoire est la juste pour améliorer la gestion des images)
 
 <img width="191" height="57" alt="image" src="https://github.com/user-attachments/assets/ec2a5777-1fef-43c0-a515-ab4e43a58543" />
 
-
+### src/images
+Ce répertoire regroupe toutes les images de l'app. Ces images sont utilisées dans les pages html grâce à l'attribut ``href=" (chemin vers l'image)"`` dans une balise ``<img>``.
 
