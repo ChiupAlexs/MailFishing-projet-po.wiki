@@ -7,3 +7,4 @@
 Pour vous aider à réaliser ces objectifs nous vous mettons ces documentation à disposition : 
 
 * [Contenu du projet (explication)](https://github.com/ChiupAlexs/MailFishing-projet-po/wiki/Contenu-du-projet-(explication))
+* [Doc utilisateur](https://github.com/ChiupAlexs/MailFishing-projet-po/wiki/Doc-utilisateur)
