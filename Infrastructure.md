@@ -32,7 +32,7 @@ Une fois sur l'interface web du router (``Rtopuitzerrt``), il faut changer son a
 # Installation et création Virus
 Comme virus nous allons utiliser le logiciel appelé Quasar, pour l'installer il faut se rendre sur github et télécharger le fichier .zip (defender va peut-être bloquer le téléchargement) : ``https://github.com/quasar/Quasar/releases``. Une fois le fichier téléchargé, il faut l'extraire pour pouvoir ensuite lancer l'exécutable Quasar. Au premier démarrage quasar va demander une clé d'authentification qu'il faudra créer et enregistrer sur le PC.  
 Une fois le logiciel démarré, cliquez sur "builder" et créez l'exécutable du virus avec les options suivantes :  
-- host -> ``172.16.1.10`` -> add -> port : 4782  
+- host : ``172.16.1.10`` -> port : ``4782`` -> add  
 <img width="535" height="455" alt="AddHost" src="https://github.com/user-attachments/assets/0d9dee3b-d6c2-478a-a9e4-7bc371f319a9" />  
 
 - cochez ``install client``, ``set file attributes to hidden``, ``get subdir attributes to hidden``  
