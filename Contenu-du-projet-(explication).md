@@ -41,6 +41,14 @@ si l'image n'est pas très lisible ouvrez la dans une nouvelle fenêtre.
 <img width="1655" height="500" alt="image" src="https://github.com/user-attachments/assets/6f75af60-0943-487a-abe2-b5c54be35f47" />
 <img width="203" height="88" alt="image" src="https://github.com/user-attachments/assets/dcaf0a06-cec0-4dc3-a088-052377155ad5" />
 
+### src/music & src/sons
+Ces répertoires sont de la même utilité et ont été créer par besoin donc on aurait pu en créer qu'un seul pour toutes les musiques ou sons du projet.
+
+<img width="148" height="54" alt="image" src="https://github.com/user-attachments/assets/23932436-d9fb-45a9-a45f-e47ee3b2c762" />
+
+### src/vidéos
+Ce répertoire regroupe toutes les vidéos du projet.
+
 
 
 
