@@ -5,8 +5,7 @@ OS : Windows 11 pro
 Nom du PC : AIF-OP-ATELUTI  
 User : Utilisateur Atelier  
 ### Configuration
-Une fois l'OS installé, changez son adresse IP en ``172.16.1.10`` le connecter au wifi ``mailfishing`` et redémarrez.
-Après avoir redémarré il faut désactiver intégralement windows defender [(Désactivation Defender)](https://github.com/ChiupAlexs/MailFishing-projet-po/wiki/Infrastructure#d%C3%A9sactivation-defender).
+Une fois l'OS installé, changez son adresse IP en ``172.16.1.10``, le connecter au wifi ``mailfishing``, désactiver intégralement windows defender [(Désactivation Defender)](https://github.com/ChiupAlexs/MailFishing-projet-po/wiki/Infrastructure#d%C3%A9sactivation-defender) puis redémarrez.
 Ensuite, il faut installer le logiciel Quasar et créer l'exécutable [(Installation Quasar et Création .exe)](https://github.com/ChiupAlexs/MailFishing-projet-po/wiki/Infrastructure#installation-et-cr%C3%A9ation-virus).  
 
 ## NUC Joueur  
