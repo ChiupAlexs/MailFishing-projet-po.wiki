@@ -49,6 +49,29 @@ Ces répertoires sont de la même utilité et ont été créer par besoin donc o
 ### src/vidéos
 Ce répertoire regroupe toutes les vidéos du projet.
 
+<img width="297" height="145" alt="image" src="https://github.com/user-attachments/assets/3ddb5def-09a5-4207-8ee0-617b35692d6c" />
+
+### src/index
+Ce fichier html est une page de lancement par défaut qui est généré à la création du projet.
+
+<img width="139" height="21" alt="image" src="https://github.com/user-attachments/assets/b488d113-ac67-425d-95c0-712b09df3bd8" />
+
+### src/launch.js
+Ce fichier javascript sert à démarrer l'application sur une page donnée.
+
+<img width="106" height="22" alt="image" src="https://github.com/user-attachments/assets/cfecd0ac-c963-4f6e-b3ab-3189a318563e" />
+
+### src/login.js
+Ce fichier javascript gère l'authentification au moment de la connexion sur la page du mot de passe. Il contrôle les caractères que l'utilisateur écrit.
+
+<img width="82" height="20" alt="image" src="https://github.com/user-attachments/assets/1cc91d3d-43e2-40f1-9c03-957f18267c9d" />
+
+### src/main.js
+Ce fichier javascript est le point central du projet. Il permet d'effectuer des actions sur plusieurs pages différentes en l'ajoutant dans l'html de cette façon : ``<script src="chemin_vers_le_fichier"></scritp>``
+
+<img width="85" height="22" alt="image" src="https://github.com/user-attachments/assets/c71b3c0f-9565-4659-a2f1-4df88fff4604" />
+
+
 
 
 
