@@ -17,7 +17,7 @@ User : Goat
 ### Configuration  
 Une fois l'OS installé, renommez le PC correctement puis changez son adresse IP en ``172.16.1.20`` le connecter au wifi "mailfishing".
 Avant de redémarrer le PC il faut d'abord désactiver windows defender [(Désactivation Defender)](https://github.com/ChiupAlexs/MailFishing-projet-po/wiki/Infrastructure#d%C3%A9sactivation-defender).
-On peut ensuite importer l'exécutable du virus créé sur le PC hacker et le lancer pour tester son fonctionnement.
+On peut ensuite importer l'exécutable du virus créé sur le PC hacker et le lancer pour tester son fonctionnement. Pour pouvoir lancer le jeu, il faut prendre la ``dist`` créer au préalable depuis webstorm et la déposer sur le bureau du NUC.
 
 ## Désactivation defender
 Marche à suivre pour désactiver windows defender sans qu'il ne se réactive à chaque redémarrage du PC :  
