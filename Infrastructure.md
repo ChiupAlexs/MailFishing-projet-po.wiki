@@ -1,4 +1,4 @@
-# Installation et configuration NUC
+# Installation et configuration matériel
 ## Laptop Hacker
 ### Installation  
 OS : Windows 11 pro  
