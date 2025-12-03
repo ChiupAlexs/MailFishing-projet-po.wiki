@@ -15,13 +15,14 @@ Pour les virus il y aura un logiciel "Quasar" qui permet de créer un exécutabl
 
 ## Introduction
 * Le jeu se lance dans le menu de démarrage :
-  * Bouton Jouer / Options
+  * Bouton Jouer / Quitter
     * Clic sur le bouton Jouer → lance le jeu
-    * Clic sur le bouton Options → renvoie à la page des options
+    * Clic sur le bouton Quitter → ferme le jeu
   * Musique de fond
   * Image animée et nom du jeu
 
 * Affichage du bureau
+  * Sur l'écran de connexion entrez le mot de passe du jeu : ``Le1r0T``
   * Dès que le bureau s'affiche, un narrateur apparaît et explique au joueur par où commencer et le met dans le contexte (avec le dossier des quêtes)
   * Une fois les explications terminées, le narrateur propose de cliquer sur un lien qui ramène au premier "piège" pour prévenir le joueur de faire attention
   * Bouton qui apparaît pour lancer le timer après la prévention
