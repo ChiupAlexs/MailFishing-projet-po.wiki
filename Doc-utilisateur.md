@@ -19,7 +19,7 @@ Le joueur sera l’employé et la personne qui joue l’hacker sera une personne
 
 # Installation  
 Tout d’abord, allumer le NUC *(mdp : Pèléasyxerrt)* et ensuite, il devrait y avoir un raccourci pour le jeu mailfishing. 
-Si il y a le « Activer Windows » en bas à droite de l’écran : Ouvrez un invite de commande en administrateur et entrez la commande slmgr /rearm puis redémarrez le PC.
+Si il y a le « Activer Windows » en bas à droite de l’écran : Ouvrez un invite de commande en administrateur et entrez la commande ``slmgr /rearm`` puis redémarrez le PC.
 **Le PC doit être connecter au réseau wifi de MailFishing**
 Après suivez ce chemin pour trouver le .exe du jeu :
 **dist/MailFishing-win32-x64/MailFishing.exe**
